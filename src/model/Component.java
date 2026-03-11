@@ -1,9 +1,30 @@
 package model;
 
-// data class
 public class Component {
+	private String name;
+	private String type;
+	private double price;
 
-    public String name;
-    public String type;
-    public double price;
+	public Component(String name, String type, double price) {
+		super();
+		this.name = name;
+		this.type = type;
+		this.price = price;
+	}
+
+	public String toString() {
+		return name + " | " + type + " | $" + price;
+	}
+
+	public String getName() {
+		return name;
+	}
+
+	public String getType() {
+		return type;
+	}
+
+	public double getPrice() {
+		return price;
+	}
 }
