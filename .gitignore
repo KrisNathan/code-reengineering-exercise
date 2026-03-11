@@ -1,0 +1,33 @@
+# Eclipse
+.metadata/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*.class
+.settings/
+.loadpath
+.externalToolBuilders/
+
+# Java-specific
+target/
+*.jar
+*.war
+*.ear
+*.log
+log/
+npm-debug.log*
+
+# OS-specific
+.DS_Store
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+
+# Maven (if applicable)
+target/
+pom.xml.tag
+pom.xml.next
+pom.xml.bak
+pom.xml.releaseBackup
